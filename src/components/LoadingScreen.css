@@ -1,0 +1,98 @@
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #fbfdff;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 500ms ease, visibility 500ms ease;
+}
+
+.loading-screen--exit {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loading-screen__content {
+  width: min(90vw, 500px);
+  text-align: center;
+}
+
+.loading-screen__journey {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 170px;
+}
+
+.loading-screen__car {
+  position: relative;
+  z-index: 1;
+  width: min(90vw, 640px);
+  max-height: 58vh;
+  height: auto;
+  object-fit: contain;
+  animation: loading-car-arrival 950ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.loading-screen__streak {
+  position: absolute;
+  left: 3%;
+  height: 2px;
+  border-radius: 999px;
+  background: #b9ddff;
+  animation: loading-streak 950ms ease-out both;
+}
+
+.loading-screen__streak--one {
+  top: 47%;
+  width: 29%;
+  animation-delay: 90ms;
+}
+
+.loading-screen__streak--two {
+  top: 61%;
+  width: 20%;
+  animation-delay: 170ms;
+}
+
+.loading-screen__brand {
+  margin: 10px 0 0;
+  color: #172033;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 800;
+  letter-spacing: -0.6px;
+}
+
+.loading-screen__tagline {
+  margin: 8px 0 0;
+  color: #687385;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+@keyframes loading-car-arrival {
+  from { opacity: 0; transform: translateX(-36px) scale(0.97); }
+  to { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+@keyframes loading-streak {
+  from { opacity: 0; transform: translateX(-22px) scaleX(0.55); transform-origin: right; }
+  to { opacity: 0.9; transform: translateX(0) scaleX(1); transform-origin: right; }
+}
+
+@media (max-width: 600px) {
+  .loading-screen__journey { min-height: 135px; }
+  .loading-screen__brand { font-size: 25px; }
+  .loading-screen__tagline { font-size: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-screen__car,
+  .loading-screen__streak { animation: none; }
+}

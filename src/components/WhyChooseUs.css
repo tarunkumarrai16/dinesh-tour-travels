@@ -1,0 +1,253 @@
+.why-section {
+  width: 100%;
+  padding: 100px 24px;
+
+  background: #ffffff;
+}
+
+.why-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.why-heading {
+  margin-bottom: 55px;
+}
+
+.why-heading h2 {
+  margin: 0;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.why-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 18px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.why-card {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 15px;
+
+  padding: 24px;
+
+  border: 1px solid #e8edf4;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 15px 35px rgba(13, 110, 253, 0.08);
+}
+
+/* =========================
+   ICON
+========================= */
+
+.why-icon {
+  width: 48px;
+  height: 48px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #eaf3ff;
+
+  font-size: 22px;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.why-card h3 {
+  margin: 2px 0 7px;
+
+  font-size: 20px;
+
+  color: #172033;
+}
+
+.why-card p {
+  margin: 0;
+
+  font-size: 15px;
+  line-height: 1.65;
+
+  color: #667085;
+}
+
+/* =========================
+   BOTTOM CTA
+========================= */
+
+.why-bottom {
+  margin-top: 50px;
+
+  padding: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 30px;
+
+  border-radius: 20px;
+
+  background: #eaf3ff;
+}
+
+.why-bottom-content {
+  max-width: 650px;
+}
+
+.why-bottom-content > span {
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 1.3px;
+
+  color: #0d6efd;
+}
+
+.why-bottom-content h3 {
+  margin: 8px 0 7px;
+
+  font-size: 25px;
+
+  color: #172033;
+}
+
+.why-bottom-content p {
+  margin: 0;
+
+  font-size: 15px;
+  line-height: 1.65;
+
+  color: #667085;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.why-bottom-buttons {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  flex-shrink: 0;
+}
+
+.why-primary-button,
+.why-whatsapp-button {
+  padding: 13px 18px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.2s ease;
+}
+
+.why-primary-button {
+  background: #0d6efd;
+  color: white;
+}
+
+.why-whatsapp-button {
+  background: #198754;
+  color: white;
+}
+
+.why-primary-button:hover,
+.why-whatsapp-button:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 950px) {
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .why-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .why-section {
+    padding: 75px 16px;
+  }
+
+  .why-heading {
+    margin-bottom: 40px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .why-card {
+    padding: 20px;
+  }
+
+  .why-bottom {
+    margin-top: 35px;
+    padding: 24px 20px;
+  }
+
+  .why-bottom-content h3 {
+    font-size: 21px;
+  }
+
+  .why-bottom-buttons {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .why-primary-button,
+  .why-whatsapp-button {
+    width: 100%;
+    text-align: center;
+  }
+}

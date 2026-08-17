@@ -1,0 +1,358 @@
+.corporate-section {
+  width: 100%;
+  padding: 105px 24px;
+
+  background: #f8fbff;
+}
+
+.corporate-container {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+
+  align-items: center;
+  gap: 70px;
+}
+
+/* =========================
+   LEFT CONTENT
+========================= */
+
+.corporate-content {
+  max-width: 650px;
+}
+
+.corporate-content h2 {
+  margin: 10px 0 22px;
+
+  font-size: clamp(36px, 4vw, 52px);
+  line-height: 1.12;
+  letter-spacing: -1px;
+
+  color: #172033;
+}
+
+.corporate-content h2 span {
+  display: block;
+  color: #0d6efd;
+}
+
+.corporate-intro {
+  max-width: 600px;
+
+  margin: 0 0 30px;
+
+  font-size: 16px;
+  line-height: 1.75;
+
+  color: #667085;
+}
+
+/* =========================
+   CORPORATE SERVICES
+========================= */
+
+.corporate-services {
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+
+  margin-bottom: 32px;
+}
+
+.corporate-service {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 15px;
+}
+
+.corporate-service-icon {
+  width: 45px;
+  height: 45px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background: #e5f0ff;
+
+  font-size: 20px;
+}
+
+.corporate-service h3 {
+  margin: 1px 0 5px;
+
+  font-size: 20px;
+
+  color: #172033;
+}
+
+.corporate-service p {
+  margin: 0;
+
+  font-size: 15px;
+  line-height: 1.65;
+
+  color: #667085;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.corporate-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 14px 20px;
+
+  border-radius: 9px;
+
+  background: #0d6efd;
+  color: white;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.25s ease;
+}
+
+.corporate-button:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 25px rgba(13, 110, 253, 0.2);
+}
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.corporate-right {
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+/* =========================
+   TRUST CARD
+========================= */
+
+.corporate-trust-card {
+  padding: 35px;
+
+  border-radius: 22px;
+
+  background: #172033;
+
+  color: white;
+
+  box-shadow: 0 25px 55px rgba(23, 32, 51, 0.16);
+}
+
+.trust-card-heading span {
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+
+  color: #9ec5fe;
+}
+
+.trust-card-heading h3 {
+  margin: 9px 0 30px;
+
+  font-size: 24px;
+
+  color: white;
+}
+
+/* =========================
+   STATS
+========================= */
+
+.corporate-stats {
+  display: grid;
+
+  grid-template-columns: 1fr auto 1fr;
+
+  align-items: center;
+
+  gap: 22px;
+
+  padding-bottom: 28px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.corporate-stat {
+  display: flex;
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+.corporate-stat strong {
+  font-size: 42px;
+  line-height: 1;
+
+  color: #9ec5fe;
+}
+
+.corporate-stat span {
+  font-size: 13px;
+  line-height: 1.55;
+
+  color: #cbd2dc;
+}
+
+.corporate-stat-divider {
+  width: 1px;
+  height: 70px;
+
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* =========================
+   TRUST NOTE
+========================= */
+
+.corporate-trust-note {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-top: 25px;
+}
+
+.corporate-trust-note span {
+  width: 22px;
+  height: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #d1fae5;
+  color: #198754;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.corporate-trust-note p {
+  margin: 0;
+
+  font-size: 14px;
+  line-height: 1.6;
+
+  color: #cbd2dc;
+}
+
+/* =========================
+   QUOTE
+========================= */
+
+.corporate-quote {
+  position: relative;
+
+  padding: 22px 25px;
+
+  border: 1px solid #e0e8f2;
+  border-radius: 15px;
+
+  background: white;
+}
+
+.corporate-quote > span {
+  position: absolute;
+
+  top: 8px;
+  left: 17px;
+
+  font-size: 42px;
+  line-height: 1;
+
+  color: #dbeafe;
+}
+
+.corporate-quote p {
+  margin: 0;
+  padding-left: 28px;
+
+  font-size: 15px;
+  line-height: 1.65;
+
+  color: #667085;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .corporate-container {
+    grid-template-columns: 1fr;
+
+    gap: 50px;
+  }
+
+  .corporate-content {
+    max-width: 750px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .corporate-section {
+    padding: 75px 16px;
+  }
+
+  .corporate-content h2 {
+    font-size: 35px;
+  }
+
+  .corporate-intro {
+    font-size: 15px;
+  }
+
+  .corporate-trust-card {
+    padding: 25px 20px;
+  }
+
+  .corporate-stats {
+    gap: 15px;
+  }
+
+  .corporate-stat strong {
+    font-size: 34px;
+  }
+
+  .corporate-stat span {
+    font-size: 11px;
+  }
+
+  .corporate-stat-divider {
+    height: 60px;
+  }
+
+  .corporate-button {
+    width: 100%;
+    justify-content: center;
+  }
+}

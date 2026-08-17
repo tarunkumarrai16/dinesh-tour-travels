@@ -1,0 +1,300 @@
+.booking-process-section {
+  width: 100%;
+  padding: 100px 24px;
+
+  background: #ffffff;
+}
+
+.booking-process-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.booking-process-heading {
+  margin-bottom: 60px;
+}
+
+/* =========================
+   STEPS
+========================= */
+
+.booking-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 20px;
+}
+
+.booking-step-wrapper {
+  position: relative;
+}
+
+.booking-step {
+  position: relative;
+
+  height: 100%;
+
+  padding: 30px 25px;
+
+  border: 1px solid #e5ebf3;
+  border-radius: 18px;
+
+  background: #ffffff;
+
+  text-align: center;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.booking-step:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 18px 40px rgba(13, 110, 253, 0.08);
+}
+
+/* =========================
+   NUMBER
+========================= */
+
+.booking-step-number {
+  position: absolute;
+
+  top: 15px;
+  right: 18px;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  color: #b8c2d0;
+}
+
+/* =========================
+   ICON
+========================= */
+
+.booking-step-icon {
+  width: 60px;
+  height: 60px;
+
+  margin: 10px auto 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 16px;
+
+  background: #eaf3ff;
+
+  font-size: 27px;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.booking-step h3 {
+  margin: 0 0 10px;
+
+  font-size: 20px;
+
+  color: #172033;
+}
+
+.booking-step p {
+  margin: 0;
+
+  font-size: 15px;
+  line-height: 1.65;
+
+  color: #667085;
+}
+
+/* =========================
+   CONNECTOR
+========================= */
+
+.booking-connector {
+  position: absolute;
+
+  top: 50%;
+  right: -18px;
+
+  z-index: 2;
+
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #0d6efd;
+  color: white;
+
+  font-size: 16px;
+
+  transform: translateY(-50%);
+}
+
+/* =========================
+   DIRECT BOOKING
+========================= */
+
+.booking-direct {
+  margin-top: 50px;
+
+  padding: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 30px;
+
+  border-radius: 20px;
+
+  background: #172033;
+  color: white;
+}
+
+.booking-direct > div:first-child {
+  max-width: 650px;
+}
+
+.booking-direct > div:first-child > span {
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 1.3px;
+
+  color: #9ec5fe;
+}
+
+.booking-direct h3 {
+  margin: 8px 0 7px;
+
+  font-size: 25px;
+}
+
+.booking-direct p {
+  margin: 0;
+
+  font-size: 15px;
+  line-height: 1.65;
+
+  color: #cbd2dc;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.booking-direct-buttons {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  flex-shrink: 0;
+}
+
+.booking-direct-buttons a {
+  padding: 12px 15px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.2s ease;
+}
+
+.booking-call-button {
+  background: #0d6efd;
+  color: white;
+}
+
+.booking-whatsapp-button {
+  background: #198754;
+  color: white;
+}
+
+.booking-email-button {
+  background: #ffffff;
+  color: #172033;
+}
+
+.booking-direct-buttons a:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .booking-steps {
+    grid-template-columns: 1fr;
+    max-width: 650px;
+
+    margin: 0 auto;
+  }
+
+  .booking-connector {
+    display: none;
+  }
+
+  .booking-direct {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .booking-process-section {
+    padding: 75px 16px;
+  }
+
+  .booking-process-heading {
+    margin-bottom: 40px;
+  }
+
+  .booking-step {
+    padding: 25px 20px;
+  }
+
+  .booking-direct {
+    margin-top: 35px;
+
+    padding: 24px 20px;
+  }
+
+  .booking-direct h3 {
+    font-size: 21px;
+  }
+
+  .booking-direct-buttons {
+    width: 100%;
+
+    flex-direction: column;
+  }
+
+  .booking-direct-buttons a {
+    width: 100%;
+
+    text-align: center;
+  }
+}
